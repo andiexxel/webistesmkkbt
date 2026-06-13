@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SMK Karya Bakti Tirtoyudo - Official Website</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .program-card-shadow {
+            box-shadow: 0 4px 20px rgba(0, 33, 71, 0.08);
+        }
+        .hero-gradient {
+            background: linear-gradient(to right, rgba(0, 10, 30, 0.9) 30%, rgba(0, 10, 30, 0.2) 100%);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-secondary-fixed-variant": "#574500",
+                      "surface-dim": "#dbd9d9",
+                      "on-tertiary-container": "#87898a",
+                      "secondary-fixed-dim": "#e9c349",
+                      "secondary-fixed": "#ffe088",
+                      "surface-variant": "#e4e2e2",
+                      "secondary": "#735c00",
+                      "on-primary-fixed-variant": "#2d476f",
+                      "surface-container": "#efeded",
+                      "inverse-surface": "#303030",
+                      "primary-fixed": "#d6e3ff",
+                      "on-error-container": "#93000a",
+                      "tertiary-container": "#1f2223",
+                      "outline-variant": "#c4c6cf",
+                      "inverse-primary": "#aec7f6",
+                      "on-background": "#1b1c1c",
+                      "on-tertiary": "#ffffff",
+                      "background": "#fbf9f8",
+                      "outline": "#74777f",
+                      "on-tertiary-fixed": "#191c1d",
+                      "error": "#ba1a1a",
+                      "on-primary": "#ffffff",
+                      "surface-container-high": "#eae8e7",
+                      "primary": "#000a1e",
+                      "on-primary-fixed": "#001b3d",
+                      "primary-container": "#002147",
+                      "surface-container-low": "#f5f3f3",
+                      "on-surface": "#1b1c1c",
+                      "on-secondary": "#ffffff",
+                      "on-secondary-container": "#745c00",
+                      "surface": "#fbf9f8",
+                      "tertiary-fixed": "#e1e3e4",
+                      "on-primary-container": "#708ab5",
+                      "surface-tint": "#465f88",
+                      "surface-container-highest": "#e4e2e2",
+                      "surface-container-lowest": "#ffffff",
+                      "on-surface-variant": "#44474e",
+                      "inverse-on-surface": "#f2f0f0",
+                      "surface-bright": "#fbf9f8",
+                      "primary-fixed-dim": "#aec7f6",
+                      "on-tertiary-fixed-variant": "#454748",
+                      "tertiary-fixed-dim": "#c5c7c8",
+                      "on-secondary-fixed": "#241a00",
+                      "error-container": "#ffdad6",
+                      "on-error": "#ffffff",
+                      "tertiary": "#090b0c",
+                      "secondary-container": "#fed65b"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "section-padding": "80px",
+                      "base": "8px",
+                      "gutter": "24px",
+                      "margin-mobile": "16px",
+                      "container-max": "1200px"
+              },
+              "fontFamily": {
+                      "headline-sm": ["Montserrat"],
+                      "body-lg": ["Inter"],
+                      "headline-md": ["Montserrat"],
+                      "display-lg-mobile": ["Montserrat"],
+                      "body-md": ["Inter"],
+                      "display-lg": ["Montserrat"],
+                      "label-md": ["Inter"],
+                      "caption": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "600"}],
+                      "caption": ["12px", {"lineHeight": "16px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+      </script>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-gutter h-20 max-w-full mx-auto bg-surface border-b border-outline-variant transition-all duration-300" id="main-nav">
+<div class="flex items-center gap-2 md:gap-3">
+<img src="logo.png" alt="Logo SMK Karya Bakti" class="h-10 md:h-12 w-auto object-contain">
+<span class="font-headline-sm text-headline-sm font-bold text-primary">SMK Karya Bakti Tirtoyudo</span>
+</div>
+<!-- Desktop Nav -->
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-primary font-bold border-b-2 border-secondary transition-all" href="index.html">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="program.html">Vocational Programs</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="fasilitas.html">Facilities</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="kontak.html">Contact</a>
+<button onclick="window.location.href='kontak.html'" class="bg-secondary-container text-primary px-6 py-2.5 font-bold rounded-lg hover:brightness-105 active:scale-95 transition-all">Register Now</button>
+</div>
+<!-- Mobile Toggle -->
+<button class="md:hidden text-primary" onclick="toggleMobileMenu()">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+<!-- Mobile Menu Overlay -->
+<div class="fixed inset-0 bg-surface z-[60] flex flex-col items-center justify-center gap-8 translate-x-full transition-transform duration-300 md:hidden" id="mobile-menu">
+<button class="absolute top-6 right-6 text-primary" onclick="toggleMobileMenu()">
+<span class="material-symbols-outlined">close</span>
+</button>
+<a class="font-headline-sm text-primary font-bold" href="index.html">Home</a>
+<a class="font-headline-sm text-on-surface-variant" href="program.html">Vocational Programs</a>
+<a class="font-headline-sm text-on-surface-variant" href="fasilitas.html">Facilities</a>
+<a class="font-headline-sm text-on-surface-variant" href="kontak.html">Contact</a>
+<button onclick="window.location.href='kontak.html'" class="bg-secondary-container text-primary px-10 py-4 font-bold rounded-lg mt-4">Register Now</button>
+</div>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[600px] md:h-[800px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A wide-angle professional shot of a modern institutional vocational school building in Indonesia. The architecture features clean lines and large windows, reflecting the bright morning sun. In the foreground, students in professional uniforms are walking towards the entrance, creating a sense of purpose and academic discipline. The overall lighting is bright and crisp, emphasizing a prestigious corporate-modern aesthetic with a focus on institutional reliability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDpfeESfgP5pMzuNjulytIHgz9iIRIgE0WTc57tRmF7yTYL6uzvqZIzDHR_ZnS0s0apvYmpv0db3IHcuz2fez5AxheT-LfhBE8bBH-gvAtepMfHm8lxLlk9GlPOewROdBF8PWgEPDW3-g52Zymdz4Bw6Lwvxub5dr2phyMCu2si2GtxOietn82dgxJ8hw2i9mnflPruRhVNCCDHMHbubRKTW2rzSWPsvMC2p_LGalqjNX-BgfzZjEKEzOHhe8OpLbdFB_9OuR_FRqZ"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-gutter w-full">
+<div class="max-w-3xl">
+<span class="inline-block px-4 py-1 bg-secondary-container text-on-secondary-fixed-variant font-label-md text-label-md rounded-full mb-6">Penerimaan Siswa Baru 2026/2027</span>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-primary mb-6">
+                        Membangun Masa Depan Gemilang bersama SMK Karya Bakti Tirtoyudo
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-primary/90 mb-10 max-w-xl">
+                        Mempersiapkan tenaga ahli profesional yang siap kerja, mandiri, dan berkarakter unggul melalui pendidikan vokasi berkualitas tinggi.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button onclick="window.location.href='kontak.html'" class="bg-secondary-container text-primary px-8 py-4 font-bold rounded-lg hover:brightness-105 active:scale-95 transition-all text-center">Daftar Sekarang</button>
+<button onclick="window.location.href='program.html'" class="border-2 border-on-primary text-on-primary px-8 py-4 font-bold rounded-lg hover:bg-on-primary hover:text-primary active:scale-95 transition-all text-center">Lihat Program Studi</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Tentang Kami Section -->
+<section class="py-section-padding px-gutter max-w-container-max mx-auto">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="aspect-square bg-surface-container rounded-2xl overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A cinematic medium shot of a modern classroom laboratory at SMK Karya Bakti Tirtoyudo. A teacher is mentoring a small group of attentive students who are working on advanced technical equipment. The laboratory is clean, organized, and filled with modern educational technology. Soft natural light flows through large windows, creating an atmosphere of focus, academic excellence, and institutional trust in a high-key light mode setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2L1KctPeyKKpsk4-Fi1jkaHEJ_sE9Wljp9Dr1F3lHpPrCXmIdIBNX3AX9wo8J2jvoxbPdgTq0by80Zwf7VxKz_ipMIKFrU2JXcXuXt2XU2KbayUADO1T6cUNCqnIIbR62f5qVnUMzGODUzfU_y3TGeb3btzCIOJBCRXQ8wxx6GnbrVz4NrAkdCX4xAqoWDDDReJANBWY677VJFINWW8hcSOyq2N7j-EaRJaJoqso2ekO3OHAjvg1xiZCiGv0lhhA9BSKfUavVmQw2"/>
+</div>
+<div class="absolute -bottom-8 -right-8 p-8 bg-primary text-on-primary hidden md:block rounded-xl shadow-xl">
+<div class="text-4xl font-bold mb-1">25+</div>
+<div class="text-sm opacity-80">Tahun Pengalaman Mendidik</div>
+</div>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Tentang Kami</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">
+                        SMK Karya Bakti Tirtoyudo merupakan institusi pendidikan vokasi yang berdedikasi tinggi dalam mencetak sumber daya manusia yang kompeten dan kompetitif di era industri modern. Berlokasi strategis di Tirtoyudo, kami telah menjadi pilar utama dalam pengembangan keterampilan teknis siswa selama lebih dari dua dekade.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 leading-relaxed">
+                        Dengan memadukan kurikulum nasional dan standar industri terbaru, kami memastikan setiap lulusan tidak hanya memiliki pengetahuan teoritis yang kuat, tetapi juga keterampilan praktis yang siap diaplikasikan langsung di dunia kerja.
+                    </p>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-md text-label-md">Akreditasi A</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">school</span>
+<span class="font-label-md text-label-md">Pengajar Profesional</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">precision_manufacturing</span>
+<span class="font-label-md text-label-md">Lab Modern</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">handshake</span>
+<span class="font-label-md text-label-md">Partner Industri</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Visi & Misi Section -->
+<section class="py-section-padding bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Visi &amp; Misi</h2>
+<div class="w-20 h-1 bg-secondary mx-auto"></div>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<!-- Visi Card -->
+<div class="bg-surface p-10 rounded-xl border border-outline-variant program-card-shadow">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 bg-primary-container flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined text-on-primary-container">visibility</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Visi Kami</h3>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant italic">
+                            "Menjadi pusat pendidikan vokasi unggulan yang menghasilkan lulusan bertaqwa, cerdas, terampil, dan berdaya saing global pada tahun 2030."
+                        </p>
+</div>
+<!-- Misi Card -->
+<div class="bg-primary p-10 rounded-xl text-on-primary">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 bg-secondary-container flex items-center justify-center rounded-lg">
+<span class="material-symbols-outlined text-primary">flag</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-primary">Misi Kami</h3>
+</div>
+<ul class="space-y-4">
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-secondary-fixed">check_circle</span>
+<span class="font-body-md text-body-md">Menyelenggarakan pembelajaran berbasis kompetensi sesuai standar industri.</span>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-secondary-fixed">check_circle</span>
+<span class="font-body-md text-body-md">Mengembangkan karakter siswa melalui pembiasaan nilai-nilai religius dan kedisiplinan.</span>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-secondary-fixed">check_circle</span>
+<span class="font-body-md text-body-md">Memperluas jaringan kerja sama dengan dunia usaha dan dunia industri (DUDI).</span>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-secondary-fixed">check_circle</span>
+<span class="font-body-md text-body-md">Mendorong inovasi dan kewirausahaan bagi seluruh warga sekolah.</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Kenapa Memilih Kami Section (Bento Grid) -->
+<section class="py-section-padding px-gutter max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Kenapa Memilih Kami?</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Keunggulan kompetitif yang memastikan masa depan siswa terjamin.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[240px]">
+<!-- Large Feature 1 -->
+<div class="md:col-span-8 md:row-span-2 group relative overflow-hidden rounded-2xl bg-surface border border-outline-variant hover:border-secondary transition-all duration-300">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A high-quality action shot of a student in a protective gear working with a professional CNC machine in a bright, modern workshop. The environment is clean and professional, with other technical students in the background. The lighting is warm and industrial, creating a sense of serious professional training and industry readiness. The shot is composed as a sophisticated hero image for a vocational program." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtn2--1gZSRYL-GaJBrehE4yfkv1-BxNuaNxZ07sglMEK4zu8cz4IouKO2G56Q59fpiVAUJf0MqESd3wxZiRsuZK_n5gNm1NYYWGXGRGO_qliFEvNQzraDHt9Rv5p0UPVjv5dBRvwm4k2ucSqTci-A8YJoyAm-LmaCO1WHQrN1Wz_Vx9o4IuEGyWY1XS0qvZbBPnJyDme6XYkHjkBHOtXirgnK9FnH2NTNEnmErIsN6MeZn5HsX7h0bmWz9X3pBiLAAQj6hBiBJ9DR"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent p-8 flex flex-col justify-end">
+<h4 class="font-headline-sm text-on-primary mb-2">Kerjasama Industri Luas</h4>
+<p class="font-body-md text-on-primary/80 max-w-md">Kami bekerja sama dengan lebih dari 50 perusahaan ternama untuk program magang dan penempatan kerja lulusan.</p>
+</div>
+</div>
+<!-- Small Feature 1 -->
+<div class="md:col-span-4 md:row-span-1 bg-surface-container-high p-8 rounded-2xl flex flex-col justify-between border border-outline-variant hover:shadow-lg transition-all">
+<span class="material-symbols-outlined text-secondary text-4xl" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+<div>
+<h4 class="font-label-md text-label-md text-primary mb-1">Career Fast-Track</h4>
+<p class="font-caption text-caption text-on-surface-variant">80% lulusan kami terserap dunia kerja dalam 6 bulan pertama.</p>
+</div>
+</div>
+<!-- Small Feature 2 -->
+<div class="md:col-span-4 md:row-span-1 bg-primary p-8 rounded-2xl flex flex-col justify-between border border-primary hover:brightness-110 transition-all">
+<span class="material-symbols-outlined text-secondary-fixed text-4xl" style="font-variation-settings: 'FILL' 1;">science</span>
+<div class="text-on-primary">
+<h4 class="font-label-md text-label-md mb-1">Laboratorium Modern</h4>
+<p class="font-caption text-caption opacity-80">Fasilitas praktek lengkap dengan standar industri terbaru.</p>
+</div>
+</div>
+<!-- Medium Feature 1 -->
+<div class="md:col-span-4 md:row-span-1 bg-secondary-container p-8 rounded-2xl flex flex-col justify-between border border-outline-variant hover:shadow-lg transition-all">
+<span class="material-symbols-outlined text-primary text-4xl" style="font-variation-settings: 'FILL' 1;">payments</span>
+<div>
+<h4 class="font-label-md text-label-md text-primary mb-1">Beasiswa Prestasi</h4>
+<p class="font-caption text-caption text-on-surface-variant">Tersedia berbagai skema beasiswa bagi siswa berprestasi dan kurang mampu.</p>
+</div>
+</div>
+<!-- Medium Feature 2 -->
+<div class="md:col-span-4 md:row-span-1 bg-surface p-8 rounded-2xl flex flex-col justify-between border border-outline-variant hover:border-primary transition-all">
+<span class="material-symbols-outlined text-primary text-4xl">psychology</span>
+<div>
+<h4 class="font-label-md text-label-md text-primary mb-1">Pendidikan Karakter</h4>
+<p class="font-caption text-caption text-on-surface-variant">Menitikberatkan pada kedisiplinan dan etika profesional dunia kerja.</p>
+</div>
+</div>
+<!-- Medium Feature 3 -->
+<div class="md:col-span-4 md:row-span-1 bg-surface-container p-8 rounded-2xl flex flex-col justify-between border border-outline-variant hover:shadow-lg transition-all">
+<span class="material-symbols-outlined text-secondary text-4xl">groups</span>
+<div>
+<h4 class="font-label-md text-label-md text-primary mb-1">Ekstrakurikuler Variatif</h4>
+<p class="font-caption text-caption text-on-surface-variant">Wadah pengembangan bakat dan minat di luar jam akademik.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Programs Quick Access -->
+<section class="py-section-padding bg-primary text-on-primary">
+<div class="max-w-container-max mx-auto px-gutter text-center">
+<h2 class="font-headline-md text-headline-md mb-12">Program Keahlian Unggulan</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="p-6 border border-on-primary/20 rounded-xl hover:bg-on-primary/10 cursor-pointer transition-all">
+<span class="material-symbols-outlined text-3xl mb-3">directions_car</span>
+<div class="font-bold">TKR</div>
+<div class="text-xs opacity-60">Teknik Kendaraan Ringan</div>
+</div>
+<div class="p-6 border border-on-primary/20 rounded-xl hover:bg-on-primary/10 cursor-pointer transition-all">
+<span class="material-symbols-outlined text-3xl mb-3">computer</span>
+<div class="font-bold">TKJ</div>
+<div class="text-xs opacity-60">Teknik Komputer &amp; Jaringan</div>
+</div>
+<div class="p-6 border border-on-primary/20 rounded-xl hover:bg-on-primary/10 cursor-pointer transition-all">
+<span class="material-symbols-outlined text-3xl mb-3">agriculture</span>
+<div class="font-bold">ATU</div>
+<div class="text-xs opacity-60">Agribisnis Ternak Unggas</div>
+</div>
+<div class="p-6 border border-on-primary/20 rounded-xl hover:bg-on-primary/10 cursor-pointer transition-all">
+<span class="material-symbols-outlined text-3xl mb-3">storefront</span>
+<div class="font-bold">BD</div>
+<div class="text-xs opacity-60">Bisnis Digital</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-primary dark:bg-tertiary-container text-on-primary py-16 px-gutter border-t border-outline-variant/10">
+    <div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-12 gap-y-10 md:gap-x-12">
+        <!-- Brand Block (Col 1-4) -->
+        <div class="md:col-span-4 flex flex-col gap-6">
+            <div class="flex items-center gap-3">
+                <img src="logo.png" alt="Logo SMK Karya Bakti" class="h-12 w-auto object-contain">
+                <span class="font-headline-md text-headline-md font-bold text-secondary-container">SMK Karya Bakti</span>
+            </div>
+            <p class="font-body-md text-body-md text-on-primary/80 leading-relaxed">
+                Pusat pendidikan vokasi unggulan yang berdedikasi mencetak lulusan bertaqwa, terampil, mandiri, dan siap kerja berstandar industri.
+            </p>
+            <div class="flex gap-3 mt-2">
+                <a class="w-10 h-10 rounded-full border border-on-primary/20 flex items-center justify-center hover:bg-secondary-container hover:text-primary transition-all duration-300" href="index.html">
+                    <span class="material-symbols-outlined text-[20px]">public</span>
+                </a>
+                <a class="w-10 h-10 rounded-full border border-on-primary/20 flex items-center justify-center hover:bg-secondary-container hover:text-primary transition-all duration-300" href="mailto:info@smkkaryabakti.sch.id">
+                    <span class="material-symbols-outlined text-[20px]">mail</span>
+                </a>
+                <a class="w-10 h-10 rounded-full border border-on-primary/20 flex items-center justify-center hover:bg-secondary-container hover:text-primary transition-all duration-300" href="tel:+6281234567890">
+                    <span class="material-symbols-outlined text-[20px]">call</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Pintasan Block (Col 5-6) -->
+        <div class="md:col-span-2 flex flex-col gap-5 md:pl-4">
+            <h4 class="font-label-md text-label-md text-secondary-fixed uppercase tracking-wider">Tautan Cepat</h4>
+            <ul class="flex flex-col gap-3">
+                <li><a class="text-on-primary/80 hover:text-secondary-fixed font-body-md text-sm transition-colors duration-200" href="index.html">Home</a></li>
+                <li><a class="text-on-primary/80 hover:text-secondary-fixed font-body-md text-sm transition-colors duration-200" href="program.html">Programs</a></li>
+                <li><a class="text-on-primary/80 hover:text-secondary-fixed font-body-md text-sm transition-colors duration-200" href="fasilitas.html">Facilities</a></li>
+                <li><a class="text-on-primary/80 hover:text-secondary-fixed font-body-md text-sm transition-colors duration-200" href="kontak.html">Admission</a></li>
+            </ul>
+        </div>
+
+        <!-- Programs Block (Col 7-9) -->
+        <div class="md:col-span-3 flex flex-col gap-5">
+            <h4 class="font-label-md text-label-md text-secondary-fixed uppercase tracking-wider">Program Keahlian</h4>
+            <ul class="flex flex-col gap-3">
+                <li><a class="text-on-primary/80 hover:text-secondary-fixed font-body-md text-sm transition-colors duration-200" href="program.html">Teknik Kendaraan Ringan (TKR)</a></li>
+                <li><a class="text-on-primary/80 hover:text-secondary-fixed font-body-md text-sm transition-colors duration-200" href="program.html">Teknik Komputer & Jaringan (TKJ)</a></li>
+                <li><a class="text-on-primary/80 hover:text-secondary-fixed font-body-md text-sm transition-colors duration-200" href="program.html">Agribisnis Ternak Unggas (ATU)</a></li>
+                <li><a class="text-on-primary/80 hover:text-secondary-fixed font-body-md text-sm transition-colors duration-200" href="program.html">Bisnis Digital (BD)</a></li>
+            </ul>
+        </div>
+
+        <!-- Kontak Block (Col 10-12) -->
+        <div class="md:col-span-3 flex flex-col gap-5">
+            <h4 class="font-label-md text-label-md text-secondary-fixed uppercase tracking-wider">Hubungi Kami</h4>
+            <ul class="flex flex-col gap-4">
+                <li class="flex items-start gap-3">
+                    <span class="material-symbols-outlined text-secondary-fixed text-lg shrink-0 mt-0.5">location_on</span>
+                    <span class="text-on-primary/80 font-body-md text-sm leading-relaxed">JL. Raya Tlogosari 641 - Tirtoyudo, Kab. Malang, Jawa Timur</span>
+                </li>
+                <li class="flex items-start gap-3">
+                    <span class="material-symbols-outlined text-secondary-fixed text-lg shrink-0 mt-0.5">schedule</span>
+                    <span class="text-on-primary/80 font-body-md text-sm leading-relaxed">
+                        Senin - Jumat: 07:00 - 15:30 WIB<br>
+                        Sabtu: 07:00 - 12:00 WIB
+                    </span>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Copyright Section -->
+    <div class="max-w-container-max mx-auto mt-16 pt-8 border-t border-on-primary/10 flex flex-col md:flex-row justify-between items-center gap-4 text-center">
+        <p class="font-caption text-caption text-on-primary/60">© 2026 SMK Karya Bakti Tirtoyudo. All rights reserved.</p>
+        <div class="flex gap-6 font-caption text-caption text-on-primary/60">
+            <a class="hover:text-secondary-fixed transition-colors" href="#">Syarat &amp; Ketentuan</a>
+            <a class="hover:text-secondary-fixed transition-colors" href="#">Kebijakan Privasi</a>
+        </div>
+    </div>
+</footer>
+<script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu.classList.contains('translate-x-full')) {
+                menu.classList.remove('translate-x-full');
+                menu.classList.add('translate-x-0');
+                document.body.style.overflow = 'hidden';
+            } else {
+                menu.classList.add('translate-x-full');
+                menu.classList.remove('translate-x-0');
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('main-nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('h-16', 'shadow-md');
+                nav.classList.remove('h-20');
+            } else {
+                nav.classList.remove('h-16', 'shadow-md');
+                nav.classList.add('h-20');
+            }
+        });
+    </script>
+</body></html>
